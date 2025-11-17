@@ -4,7 +4,7 @@ import ex0.Building;
 import ex0.CallForElevator;
 
 /**
- * This interface represents the main Algorithms for the "load-balancing" the Calls for elevators in a building (aka OOP Ex0).
+ * This interface represents the main Algorithms for the "load-balancing" the Calls for elevators in a building.
  * It assumes online algorithm.
  */
 public interface ElevatorAlgo {

@@ -23,7 +23,7 @@ public class ShabatElev2Algo implements ElevatorAlgo {
 
     @Override
     public String algoName() {
-        return "Ex0_OOP_Basic_Shabat_Elevator_Algo(2)";
+        return "Ex0_Basic_Shabat_Elevator_Algo(2)";
     }
 
     @Override

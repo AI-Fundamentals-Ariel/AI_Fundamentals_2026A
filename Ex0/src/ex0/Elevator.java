@@ -3,7 +3,7 @@ package ex0;
 /**
  * This is the interface of a Simple Elevator in time - which has a range of floors it can visit, and has a goto and stop functionality.
  * The Elevator uses the "System" (simulated) time. e.g., for computing its current position.
- * This interface is part of Ex0 of OOP course (CS.Ariel University)
+
  */
 public interface Elevator {
     public static final int UP = 1, LEVEL = 0, DOWN = -1, ERROR = -2;

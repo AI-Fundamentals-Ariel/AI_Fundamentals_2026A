@@ -109,7 +109,7 @@ The simulator prints:
 Example output:
 
 ```text
-Ex0 - OOP Simulator
+Ex0 - Simulator
 Time: start: 0.0,  end: 1000.0,  dt: 1.0
 Building: ex0.simulator.Builging_A [-2,10]
 0) ex0.simulator.Elevator_A, Elev_0, speed: 1.0, open/close: 2.0,  start/stop: 3.0

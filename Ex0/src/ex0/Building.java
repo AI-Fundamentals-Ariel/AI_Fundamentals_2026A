@@ -1,7 +1,7 @@
 package ex0;
 
 /** This interface represents a building with several floors and elevators.
- * The interface is part of Ex0 - OOP (Ariel U.) */
+ */
 public interface Building {
     /** @return the building name - this method is only for "GUI" and testing - it is not needed for Ex0. */
     public String getBuildingName();
